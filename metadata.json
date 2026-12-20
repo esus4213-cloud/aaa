@@ -1,0 +1,6 @@
+{
+  "name": "Voz de Epona",
+  "description": "Plataforma editorial de conversão de livros em audiolivros contínuos com extração integral, síntese de voz real, recuperação automática de falhas e montagem em arquivo MP3 único.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
